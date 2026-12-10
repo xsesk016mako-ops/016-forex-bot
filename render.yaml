@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: aureus-ea
+    runtime: node
+    plan: starter
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: APP_KEY
+        sync: false
